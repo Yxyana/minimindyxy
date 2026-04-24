@@ -1,0 +1,22 @@
+# checkpoints / model weights
+checkpoints/
+out/
+out_official/
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+*.pt
+*.onnx
+
+# datasets
+dataset/*.jsonl
+*.parquet
+*.npy
+*.npz
+
+# cache / logs
+__pycache__/
+*.pyc
+*.log
+.DS_Store
